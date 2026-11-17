@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:Luces y sombras de la química española en el siglo XX
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-DTSTAMP:20261022T142422Z
-UID:7dbc4860e577f36ab5001822e5891203888fd9c12392e0f2717abc26cf087399@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- luces-y-sombras-de-la-quimica-espanola-en-el-siglo-xx.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/luces-y-
- sombras-de-la-quimica-espanola-en-el-siglo-xx.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:El Romancero impreso en el siglo XVI. La imprenta popular y los pl
  iegos sueltos góticos
 DTSTART;VALUE=DATE:20261117
@@ -127,5 +115,17 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  las-artes-y-las-letras-en-la-espana-del-siglo-xxi-arquitectura.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/las-arte
  s-y-las-letras-en-la-espana-del-siglo-xxi-arquitectura.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La identificación biométrica: aplicaciones y vulnerabilidades
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261117T181718Z
+UID:3d4b59813a000bd780131d99ab7ed229b6278f220b2908d3f8de501f80317b85@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ la-identificacion-biometrica-aplicaciones-y-vulnerabilidades.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-ident
+ ificacion-biometrica-aplicaciones-y-vulnerabilidades.html
 END:VEVENT
 END:VCALENDAR
