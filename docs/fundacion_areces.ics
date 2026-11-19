@@ -2,33 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:El Romancero impreso en el siglo XVI. La imprenta popular y los pl
- iegos sueltos góticos
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-DTSTAMP:20261023T140726Z
-UID:08f66bcf88185f34a9b9e2abcac230841f25275d11a97b88c006a4e0abbfc3ef@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- el-romancero-impreso-en-el-siglo-xvi-la-imprenta-popular-y-los-pliegos-sue
- ltos-goticos.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/el-roman
- cero-impreso-en-el-siglo-xvi-la-imprenta-popular-y-los-pliegos-sueltos-got
- icos.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:El poder de las expectativas: Premios Nobel de Economía 2026
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-DTSTAMP:20261024T131024Z
-UID:616421bd21b95f148b93583ed72d001e7e2b268c79e8a4a97d0162943c901a35@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- el-poder-de-las-expectativas-premios-nobel-de-economia-2026.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/el-poder
- -de-las-expectativas-premios-nobel-de-economia-2026.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La oposición al régimen: de la lucha a la nostalgia
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
@@ -127,5 +100,29 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  la-identificacion-biometrica-aplicaciones-y-vulnerabilidades.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-ident
  ificacion-biometrica-aplicaciones-y-vulnerabilidades.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:I Conferencia Anual de FEDEA: retos para la economía española
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+DTSTAMP:20261119T180254Z
+UID:d4688729dc50acb4c94ef8880bae5a9dcd8171a92b6440cc7f8a732018193f55@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ i-conferencia-anual-de-fedea-retos-para-la-economia-espanola.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/i-confer
+ encia-anual-de-fedea-retos-para-la-economia-espanola.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:¿Cómo curábamos con aquellos viejos cacharros?
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20261119T180254Z
+UID:1d42faf64596202d2c3871cc9d682c3d5e171710f2dd70eac967d1c3657fabcb@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ como-curabamos-con-aquellos-viejos-cacharros.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/como-cur
+ abamos-con-aquellos-viejos-cacharros.html
 END:VEVENT
 END:VCALENDAR
