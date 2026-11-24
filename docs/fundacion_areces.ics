@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:Enfermedades Neurodegenerativas y Demencias
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-DTSTAMP:20261030T154137Z
-UID:700a0f5eb3e624fbaabc1464b7397afeabd82d65864d43ae560f4f830d8ad052@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- enfermedades-neurodegenerativas-y-demencias.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/enfermed
- ades-neurodegenerativas-y-demencias.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Migration in the 21st Century: Policies\, Realities and Challenges
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
@@ -88,6 +76,20 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  i-conferencia-anual-de-fedea-retos-para-la-economia-espanola.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/i-confer
  encia-anual-de-fedea-retos-para-la-economia-espanola.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cuarenta años de macroeconomía: situación actual y perspectivas
+  de futuro
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261124T200042Z
+UID:6cbb9f01b673177df84201020d5a180881f88f875c0440399ff552f3fa05fced@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ cuarenta-anos-de-macroeconomia-situacion-actual-y-perspectivas-de-futuro.h
+ tml
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/cuarenta
+ -anos-de-macroeconomia-situacion-actual-y-perspectivas-de-futuro.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:¿Cómo curábamos con aquellos viejos cacharros?
