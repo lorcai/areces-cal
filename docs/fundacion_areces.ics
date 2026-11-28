@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:Migration in the 21st Century: Policies\, Realities and Challenges
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-DTSTAMP:20261104T165617Z
-UID:33d0fa76aa5aceeb2f994ec90aa49fa6b8b7c1732c19309f8ebfd0b42068e159@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- migration-in-the-21st-century-policies-realities-and-challenges.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/migratio
- n-in-the-21st-century-policies-realities-and-challenges.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La influencia norteamericana sobre la arquitectura española en el
   período de entre guerras
 DTSTART;VALUE=DATE:20261130
