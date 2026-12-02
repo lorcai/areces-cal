@@ -2,31 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:La influencia norteamericana sobre la arquitectura española en el
-  período de entre guerras
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20261106T163834Z
-UID:187b9c9a772ab67e459535ced8f638d8a16a045c8ea532437b43319f0c7fe28a@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- la-influencia-norteamericana-sobre-la-arquitectura-espanola.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-influ
- encia-norteamericana-sobre-la-arquitectura-espanola.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Las artes y las letras en la España del siglo XXI: Arquitectura
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-DTSTAMP:20261113T170022Z
-UID:4d59e084e75f34bf8ff1ec03cee57ea6f9d95afdbbcf4d05c31df58399e1b11f@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- las-artes-y-las-letras-en-la-espana-del-siglo-xxi-arquitectura.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/las-arte
- s-y-las-letras-en-la-espana-del-siglo-xxi-arquitectura.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La identificación biométrica: aplicaciones y vulnerabilidades
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
@@ -75,5 +50,18 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  como-curabamos-con-aquellos-viejos-cacharros.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/como-cur
  abamos-con-aquellos-viejos-cacharros.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Somos Raicex Lab - Encuentro de la Red de Asociaciones de Investig
+ adores y Científicos Españoles en el Exterior
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+DTSTAMP:20261202T063900Z
+UID:b2d7a69c332168e76bf381edb944362e8640408f80c7ee82dea20ba66bc266bf@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ somos-raicex-lab.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/somos-ra
+ icex-lab.html
 END:VEVENT
 END:VCALENDAR
