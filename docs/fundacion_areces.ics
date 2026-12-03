@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:La identificación biométrica: aplicaciones y vulnerabilidades
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261117T181718Z
-UID:3d4b59813a000bd780131d99ab7ed229b6278f220b2908d3f8de501f80317b85@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- la-identificacion-biometrica-aplicaciones-y-vulnerabilidades.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-ident
- ificacion-biometrica-aplicaciones-y-vulnerabilidades.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:I Conferencia Anual de FEDEA: retos para la economía española
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
