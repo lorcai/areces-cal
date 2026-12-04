@@ -52,4 +52,58 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/somos-ra
  icex-lab.html
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nuevas infraestructuras de comunicación\, navegación y exploraci
+ ón de la Luna
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20261204T174720Z
+UID:f7513ef34335f8e5d0c7136d1e8972e782fa7658421c6cec4ac37d5311708297@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ nuevas-infraestructuras-de-comunicacion-navegacion-y-exploracion-de-la-lun
+ a.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/nuevas-i
+ nfraestructuras-de-comunicacion-navegacion-y-exploracion-de-la-luna.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plataformas digitales como infraestructuras de salud pública: có
+ mo vivir bien en las sociedades digitales
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20261204T174720Z
+UID:6124c852835aab712f0f266d9cbf385541cadb5f216f19d484c86846ed166ecf@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ plataformas-digitales-como-infraestructuras-de-salud-publica-como-vivir-bi
+ en-en-las-sociedades-digitales.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/platafor
+ mas-digitales-como-infraestructuras-de-salud-publica-como-vivir-bien-en-la
+ s-sociedades-digitales.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tecnología y Sociedad: IA y Longevidad
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+DTSTAMP:20261204T174720Z
+UID:5f99cfb0aa32156db7064b4db40c1d0813d4655ccb4c3b8db7528fa4df6cf6fb@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ tecnologia-y-sociedad-ia-y-longevidad.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/tecnolog
+ ia-y-sociedad-ia-y-longevidad.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Música española\, música extranjera: antes de que la pregunta e
+ xistiera
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+DTSTAMP:20261204T174720Z
+UID:909495c59a7bb484a8caad86e5ce9ea9d89bc04b21a5f888132827087315dfad@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ musica-espanola-musica-extranjera-antes-de-que-la-pregunta-existiera.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/musica-e
+ spanola-musica-extranjera-antes-de-que-la-pregunta-existiera.html
+END:VEVENT
 END:VCALENDAR
