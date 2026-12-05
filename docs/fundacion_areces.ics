@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:I Conferencia Anual de FEDEA: retos para la economía española
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261119T180254Z
-UID:d4688729dc50acb4c94ef8880bae5a9dcd8171a92b6440cc7f8a732018193f55@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- i-conferencia-anual-de-fedea-retos-para-la-economia-espanola.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/i-confer
- encia-anual-de-fedea-retos-para-la-economia-espanola.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cuarenta años de macroeconomía: situación actual y perspectivas
   de futuro
 DTSTART;VALUE=DATE:20261211
