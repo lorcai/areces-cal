@@ -41,8 +41,7 @@ URL:https://www.fundacionareces.es/fundacionareces/es/actividades/somos-ra
  icex-lab.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La Luna: la próxima frontera de la exploración humana Ciencia\, 
- tecnología y geopolítica de la nueva era de exploración lunar
+SUMMARY:La Luna: la próxima frontera de la exploración humana
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 DTSTAMP:20261204T174720Z
