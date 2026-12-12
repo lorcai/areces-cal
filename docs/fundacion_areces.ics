@@ -2,20 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:Cuarenta años de macroeconomía: situación actual y perspectivas
-  de futuro
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-DTSTAMP:20261124T200042Z
-UID:6cbb9f01b673177df84201020d5a180881f88f875c0440399ff552f3fa05fced@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- cuarenta-anos-de-macroeconomia-situacion-actual-y-perspectivas-de-futuro.h
- tml
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/cuarenta
- -anos-de-macroeconomia-situacion-actual-y-perspectivas-de-futuro.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:¿Cómo curábamos con aquellos viejos cacharros?
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
@@ -67,6 +53,20 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/platafor
  mas-digitales-como-infraestructuras-de-salud-publica-como-vivir-bien-en-la
  s-sociedades-digitales.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La gestión del profesorado: selección\, evaluación y retribuci
+ ón de los docentes
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+DTSTAMP:20261212T021544Z
+UID:8f367a7f05a695b7c4203e47f71ffc56f5eb23316da5412c7cc170e615ddb508@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ la-gestion-del-profesorado-seleccion-evaluacion-y-retribucion-de-los-docen
+ tes.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-gesti
+ on-del-profesorado-seleccion-evaluacion-y-retribucion-de-los-docentes.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tecnología y Sociedad: IA y Longevidad
