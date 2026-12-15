@@ -2,18 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:¿Cómo curábamos con aquellos viejos cacharros?
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-DTSTAMP:20261119T180254Z
-UID:1d42faf64596202d2c3871cc9d682c3d5e171710f2dd70eac967d1c3657fabcb@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- como-curabamos-con-aquellos-viejos-cacharros.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/como-cur
- abamos-con-aquellos-viejos-cacharros.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Somos Raicex Lab - Encuentro de la Red de Asociaciones de Investig
  adores y Científicos Españoles en el Exterior
 DTSTART;VALUE=DATE:20261217
