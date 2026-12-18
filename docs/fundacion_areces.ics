@@ -2,19 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Research Events//Areces//EN
 BEGIN:VEVENT
-SUMMARY:Somos Raicex Lab - Encuentro de la Red de Asociaciones de Investig
- adores y Científicos Españoles en el Exterior
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261202T063900Z
-UID:b2d7a69c332168e76bf381edb944362e8640408f80c7ee82dea20ba66bc266bf@arece
- s
-DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
- somos-raicex-lab.html
-URL:https://www.fundacionareces.es/fundacionareces/es/actividades/somos-ra
- icex-lab.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:La Luna: la próxima frontera de la exploración humana
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
