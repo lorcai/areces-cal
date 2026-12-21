@@ -30,6 +30,18 @@ URL:https://www.fundacionareces.es/fundacionareces/es/actividades/platafor
  s-sociedades-digitales.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Venus doblemente pálida: el Renacimiento y la sífilis
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20261221T184315Z
+UID:bb47df3d12410472128bfe32aa7f639528612caf1f57e72f3c04784520f65225@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ la-venus-doblemente-palida-el-renacimiento-y-la-sifilis.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/la-venus
+ -doblemente-palida-el-renacimiento-y-la-sifilis.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La gestión del profesorado: selección\, evaluación y retribuci
  ón de los docentes
 DTSTART;VALUE=DATE:20270121
@@ -54,6 +66,18 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  tecnologia-y-sociedad-ia-y-longevidad.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/tecnolog
  ia-y-sociedad-ia-y-longevidad.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Santiago Ramón y Cajal y su escuela
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+DTSTAMP:20261221T184315Z
+UID:81ee876811e0768d142b4fa2dbd4b76527094c3c5cbca94cecfbeb5c7d640197@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ santiago-ramon-y-cajal-y-su-escuela.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/santiago
+ -ramon-y-cajal-y-su-escuela.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Música española\, música extranjera: antes de que la pregunta e
