@@ -68,6 +68,18 @@ URL:https://www.fundacionareces.es/fundacionareces/es/actividades/tecnolog
  ia-y-sociedad-ia-y-longevidad.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Atractivos y singularidades del romancero sefardí
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+DTSTAMP:20261223T162231Z
+UID:1ab2c6d1bf5959a059a8c48555c28a61e58c13675151e8f67e3ad3aca7654901@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ atractivos-y-singularidades-del-romancero-sefardi.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/atractiv
+ os-y-singularidades-del-romancero-sefardi.html
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Santiago Ramón y Cajal y su escuela
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
@@ -91,5 +103,17 @@ DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
  musica-espanola-musica-extranjera-antes-de-que-la-pregunta-existiera.html
 URL:https://www.fundacionareces.es/fundacionareces/es/actividades/musica-e
  spanola-musica-extranjera-antes-de-que-la-pregunta-existiera.html
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Historias de supervivencia en la fauna española
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+DTSTAMP:20261223T162231Z
+UID:5fe5b7f1ca3bd672c20545780fa7a1d01f7fd7c4a43419ea517db84fc737cc21@arece
+ s
+DESCRIPTION:https://www.fundacionareces.es/fundacionareces/es/actividades/
+ historias-de-supervivencia-en-la-fauna-espanola.html
+URL:https://www.fundacionareces.es/fundacionareces/es/actividades/historia
+ s-de-supervivencia-en-la-fauna-espanola.html
 END:VEVENT
 END:VCALENDAR
